@@ -1,0 +1,18 @@
+# Virtual Environment
+.venv/
+
+# PyCharm files
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Model files
+models/
+
+requirements.txt
+sample.ipynb
